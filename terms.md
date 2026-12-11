@@ -1,77 +1,34 @@
-# HDX-Bot | Terms of Service & Nutzungsbedingungen
-
-[English](#english) | [Deutsch](#deutsch)
-
----
-
-## English
-
-**Last updated: December 11, 2026**
-
-### 1. General
-These Terms of Service apply to the use of HDX-Bot on Discord.
-
-### 2. Usage
-Users must comply with Discord's Terms of Service and Community Guidelines.
-
-### 3. Prohibited Activities
-- Spamming or abusing bot commands.
-- Exploiting bugs or security vulnerabilities.
-- Harassing other users.
-- Manipulating bot functionality.
-- Engaging in illegal activities.
-
-### 4. Availability
-HDX-Bot is provided without a guarantee of uninterrupted or error-free availability. Features may be modified or discontinued.
-
-### 5. Termination
-Access to HDX-Bot may be restricted or suspended if these terms are violated.
-
-### 6. Liability
-Applicable statutory liability provisions apply.
-
-### 7. Changes
-These Terms of Service may be updated when necessary.
-
-### 8. Contact
-Operator: [Operator name]
-Email: [Contact email]
-
----
-
-## Deutsch
-
-**Stand: 11. Dezember 2026**
-
-### 1. Allgemeines
-Diese Nutzungsbedingungen gelten für die Verwendung des HDX-Bots auf Discord.
-
-### 2. Nutzung
-Nutzer müssen die Nutzungsbedingungen und Community-Richtlinien von Discord einhalten.
-
-### 3. Verbotene Aktivitäten
-- Spam und Missbrauch von Bot-Befehlen.
-- Ausnutzen von Fehlern oder Sicherheitslücken.
-- Belästigung anderer Nutzer.
-- Manipulation der Bot-Funktionen.
-- Rechtswidrige Aktivitäten.
-
-### 4. Verfügbarkeit
-Eine ununterbrochene und fehlerfreie Verfügbarkeit wird nicht garantiert. Funktionen können geändert oder eingestellt werden.
-
-### 5. Nutzungsausschluss
-Bei Verstößen kann der Zugang zum HDX-Bot eingeschränkt oder gesperrt werden.
-
-### 6. Haftung
-Es gelten die gesetzlichen Haftungsbestimmungen.
-
-### 7. Änderungen
-Diese Nutzungsbedingungen können bei Bedarf aktualisiert werden.
-
-### 8. Kontakt
-Betreiber: [Betreibername]
-E-Mail: [Kontakt-E-Mail]
-
----
-
-© 2026 HDX-Bot
+[terms.html](https://github.com/user-attachments/files/36237513/terms.html)
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090d17"><title>Nutzungsbedingungen | HDX Group</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#192c50,transparent 55%) fixed,#090d17;color:#edf3ff;font:16px/1.75 system-ui,sans-serif}a{color:#a9bfff;text-decoration:none}a:hover{text-decoration:underline}header,main,footer{max-width:1160px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #29364d;gap:12px}.brand{display:flex;align-items:center;gap:12px;color:#edf3ff;font-weight:800;letter-spacing:2px}.logo{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#4169ed;color:white;font-size:23px;box-shadow:0 0 30px #4169ed55}.lang{display:flex;gap:4px;background:#111a2b;border:1px solid #29364d;padding:4px;border-radius:10px}button{font:inherit;color:#b9c8e0;background:transparent;border:0;border-radius:6px;padding:6px 12px;cursor:pointer}button[aria-pressed=true]{background:#304d9a;color:white}.hero{padding:42px 0 32px}.eyebrow{font-size:12px;letter-spacing:3px;color:#91acff;font-weight:700}h1{font-size:clamp(34px,5vw,62px);letter-spacing:-.045em;line-height:1.12;margin:14px 0;color:#edf3ff}.date{color:#aab8cf;font-size:14px}.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:start}aside{position:sticky;top:20px;background:#111a2b;border:1px solid #29364d;border-radius:18px;padding:20px}aside strong{display:block;margin-bottom:12px}aside a{display:block;font-size:13px;padding:6px 0;line-height:1.45}article{min-width:0}section.chapter{background:#111a2bd9;border:1px solid #29364d;border-radius:18px;padding:24px 30px;margin-bottom:16px;overflow-wrap:anywhere}h2{font-size:21px;line-height:1.4;margin:0 0 14px;color:#edf3ff}p,li{color:#c0cce0}p{margin:10px 0}li{padding:3px 0}li::marker{color:#8daaff}footer{border-top:1px solid #29364d;color:#aab8cf;font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.other{display:block;border-top:1px solid #29364d;margin-top:16px;padding-top:14px;font-weight:600}.back{font-size:14px;font-weight:600}a:focus-visible,button:focus-visible{outline:3px solid #a9bfff;outline-offset:4px}[hidden]{display:none!important}@media(max-width:760px){.layout{grid-template-columns:1fr}aside{position:static}section.chapter{padding:20px}header,main,footer{padding:18px}.hero{padding:28px 0}.brand{letter-spacing:1px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style></head><body><header><a class="brand" href="index.html"><span class="logo">H</span>HDX GROUP</a><div class="lang" aria-label="Language"><button data-lang="de" aria-pressed="true">DE</button><button data-lang="en" aria-pressed="false">EN</button></div></header><main><div data-panel="de" lang="de" ><div class="hero"><a class="back" href="index.html">← Zurück zum Legal Center</a><p class="eyebrow">HDX BOT / LEGAL CENTER</p><h1>Nutzungsbedingungen</h1><div class="date"><p><strong>Stand: 11. Dezember 2026</strong></p>
+</div></div><div class="layout"><aside><strong>Inhaltsverzeichnis</strong><a href="#de-1">1. Allgemeines</a><a href="#de-2">2. Nutzung</a><a href="#de-3">3. Verbotene Aktivitäten</a><a href="#de-4">4. Verfügbarkeit</a><a href="#de-5">5. Nutzungsausschluss</a><a href="#de-6">6. Haftung</a><a href="#de-7">7. Änderungen</a><a href="#de-8">8. Kontakt</a><a class="other" href="privacy.html?lang=de">Datenschutzerklärung →</a></aside><article><section class="chapter" id="de-1"><h2>1. Allgemeines</h2><p>Diese Nutzungsbedingungen gelten für die Verwendung des HDX-Bots auf Discord.</p>
+</section><section class="chapter" id="de-2"><h2>2. Nutzung</h2><p>Nutzer müssen die Nutzungsbedingungen und Community-Richtlinien von Discord einhalten.</p>
+</section><section class="chapter" id="de-3"><h2>3. Verbotene Aktivitäten</h2><ul>
+<li>Spam und Missbrauch von Bot-Befehlen.</li>
+<li>Ausnutzen von Fehlern oder Sicherheitslücken.</li>
+<li>Belästigung anderer Nutzer.</li>
+<li>Manipulation der Bot-Funktionen.</li>
+<li>Rechtswidrige Aktivitäten.</li>
+</ul>
+</section><section class="chapter" id="de-4"><h2>4. Verfügbarkeit</h2><p>Eine ununterbrochene und fehlerfreie Verfügbarkeit wird nicht garantiert. Funktionen können geändert oder eingestellt werden.</p>
+</section><section class="chapter" id="de-5"><h2>5. Nutzungsausschluss</h2><p>Bei Verstößen kann der Zugang zum HDX-Bot eingeschränkt oder gesperrt werden.</p>
+</section><section class="chapter" id="de-6"><h2>6. Haftung</h2><p>Es gelten die gesetzlichen Haftungsbestimmungen.</p>
+</section><section class="chapter" id="de-7"><h2>7. Änderungen</h2><p>Diese Nutzungsbedingungen können bei Bedarf aktualisiert werden.</p>
+</section><section class="chapter" id="de-8"><h2>8. Kontakt</h2><p>Betreiber: [Betreibername]
+E-Mail: [Kontakt-E-Mail]</p>
+</section></article></div></div><div data-panel="en" lang="en" hidden><div class="hero"><a class="back" href="index.html">← Back to Legal Center</a><p class="eyebrow">HDX BOT / LEGAL CENTER</p><h1>Terms of Service</h1><div class="date"><p><strong>Last updated: December 11, 2026</strong></p>
+</div></div><div class="layout"><aside><strong>Contents</strong><a href="#en-1">1. General</a><a href="#en-2">2. Usage</a><a href="#en-3">3. Prohibited Activities</a><a href="#en-4">4. Availability</a><a href="#en-5">5. Termination</a><a href="#en-6">6. Liability</a><a href="#en-7">7. Changes</a><a href="#en-8">8. Contact</a><a class="other" href="privacy.html?lang=en">Privacy Policy →</a></aside><article><section class="chapter" id="en-1"><h2>1. General</h2><p>These Terms of Service apply to the use of HDX-Bot on Discord.</p>
+</section><section class="chapter" id="en-2"><h2>2. Usage</h2><p>Users must comply with Discord's Terms of Service and Community Guidelines.</p>
+</section><section class="chapter" id="en-3"><h2>3. Prohibited Activities</h2><ul>
+<li>Spamming or abusing bot commands.</li>
+<li>Exploiting bugs or security vulnerabilities.</li>
+<li>Harassing other users.</li>
+<li>Manipulating bot functionality.</li>
+<li>Engaging in illegal activities.</li>
+</ul>
+</section><section class="chapter" id="en-4"><h2>4. Availability</h2><p>HDX-Bot is provided without a guarantee of uninterrupted or error-free availability. Features may be modified or discontinued.</p>
+</section><section class="chapter" id="en-5"><h2>5. Termination</h2><p>Access to HDX-Bot may be restricted or suspended if these terms are violated.</p>
+</section><section class="chapter" id="en-6"><h2>6. Liability</h2><p>Applicable statutory liability provisions apply.</p>
+</section><section class="chapter" id="en-7"><h2>7. Changes</h2><p>These Terms of Service may be updated when necessary.</p>
+</section><section class="chapter" id="en-8"><h2>8. Contact</h2><p>Operator: [Operator name]
+Email: [Contact email]</p>
+</section></article></div></div></main><footer><span>© 2026 HDX-Bot</span><a href="#">↑ Top</a><span>HDX Group · Legal Center</span></footer><script>const titles={'de': 'Nutzungsbedingungen', 'en': 'Terms of Service'};function setLang(l){document.documentElement.lang=l;document.title=titles[l]+' | HDX Group';document.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==l);document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===l)));try{localStorage.setItem('hdx-lang',l)}catch(e){}}let l=new URLSearchParams(location.search).get('lang');if(!l){try{l=localStorage.getItem('hdx-lang')}catch(e){}}if(location.hash.startsWith('#en-')||location.hash==='#english')l='en';if(location.hash.startsWith('#de-')||location.hash==='#deutsch')l='de';setLang(l==='en'?'en':'de');document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{setLang(b.dataset.lang);history.replaceState(null,'',location.pathname+'?lang='+b.dataset.lang);window.scrollTo(0,0)}));</script></body></html>
