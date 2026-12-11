@@ -1,3 +1,4 @@
+[privacy.md](https://github.com/user-attachments/files/36237531/privacy.md)
 # HDX-Bot | Privacy Policy & Datenschutzerklärung
 
 [English](#english) | [Deutsch](#deutsch)
